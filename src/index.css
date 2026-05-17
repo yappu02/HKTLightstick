@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Inter:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&family=Noto+Serif+KR:wght@700;900&family=Dela+Gothic+One&display=swap');
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'GmarketSansBold';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@theme {
+  --font-sans: "Inter", "Noto Sans KR", "Noto Sans JP", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Dela Gothic One", "Noto Sans JP", "Noto Sans KR", cursive;
+  --font-serif: "Noto Serif KR", "Noto Serif JP", "MS Mincho", "Yu Mincho", serif;
+  --font-kr-trendy: "GmarketSansBold", "Black Han Sans", sans-serif;
+
+  
+  --color-primary-h: #6CBA4D;
+  --color-primary-kiv: #5791D1;
+  --color-primary-trainee: #cccccc;
+}
+
+@layer base {
+  body {
+    @apply bg-[#ffffff] text-[#121212] font-sans antialiased overflow-x-hidden;
+  }
+  
+  /* Hide scrollbars globally */
+  * {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+  *::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+}
+
+.lightstick-glow {
+  transition: all 0.3s ease;
+}
+
+.member-circle {
+  transition: all 0.2s ease;
+}
+
+.member-circle:active {
+  transform: scale(0.95);
+}
+
